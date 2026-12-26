@@ -1,0 +1,13 @@
+[package]
+name = "aacplink-dongle"
+description = "USB transport for the Carlinkit CarPlay / Android Auto adapter"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+aacplink-protocol.workspace = true
+rusb = { version = "0.9", features = ["vendored"] }
+thiserror.workspace = true
+tracing.workspace = true
+crossbeam-channel.workspace = true

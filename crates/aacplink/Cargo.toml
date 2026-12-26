@@ -1,0 +1,28 @@
+[package]
+name = "aacplink"
+description = "CarPlay / Android Auto receiver for Carlinkit USB adapters"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+aacplink-protocol.workspace = true
+aacplink-dongle.workspace = true
+aacplink-aa = { path = "../aacplink-aa" }
+anyhow.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+crossbeam-channel.workspace = true
+serde_json.workspace = true
+clap = { version = "4", features = ["derive"] }
+winit = "0.30"
+softbuffer = "0.4"
+openh264 = "0.9"
+cpal = "0.18"
+ctrlc = { version = "3.5.4", features = ["termination"] }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2-core-foundation = "0.3"
+objc2-core-media = "0.3"
+objc2-core-video = "0.3"
+objc2-video-toolbox = "0.3"

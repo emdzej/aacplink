@@ -1,0 +1,18 @@
+[package]
+name = "aacplink-aa"
+description = "Native Android Auto head unit (wired, over USB Android Open Accessory)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+prost = "0.14"
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12", "logging"] }
+rustls-pki-types = { version = "1", features = ["std"] }
+rusb = { version = "0.9", features = ["vendored"] }
+thiserror.workspace = true
+tracing.workspace = true
+crossbeam-channel.workspace = true
+
+[dev-dependencies]
+rcgen = "0.14"
