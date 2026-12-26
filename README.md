@@ -137,6 +137,10 @@ covers the wireless version: Bluetooth iAP2 and a 5 GHz Wi-Fi link.
 - [valinet/nbt-aacp](https://github.com/valinet/nbt-aacp): native CarPlay and AA on BMW NBT
 - [aurimelisprojects/nbt-wireless](https://github.com/aurimelisprojects/nbt-wireless): wireless add-on for it
 
+## License
+
+[MIT](LICENSE)
+
 Unofficial. Not affiliated with Apple, Google or Carlinkit.
 
 ---
